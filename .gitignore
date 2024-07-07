@@ -6,3 +6,9 @@ debug
 foo.*
 *.log
 data
+
+# macOS
+.DS_Store
+
+# misc
+lazy-lock.json
